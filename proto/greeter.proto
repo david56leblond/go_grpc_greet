@@ -1,6 +1,6 @@
 syntax = "proto3";
 
-option go_package = "gitlab.com/gitlab-org/project-templates/go-micro/proto";
+option go_package = "dc01dgitlab01v.atempo.com/davidb/go";
 
 service Greeter {
 	rpc Hello(HelloRequest) returns (HelloResponse) {}
