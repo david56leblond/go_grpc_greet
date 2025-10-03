@@ -3,8 +3,9 @@ package main
 import (
 	"context"
 	"log"
+	"fmt"
 
-	proto "gitlab.com/gitlab-org/project-templates/go-micro/proto"
+	proto "dc01dgitlab01v.atempo.com/davidb/go/proto"
 	"go-micro.dev/v4"
 )
 
@@ -16,7 +17,9 @@ func (g *Greeter) Hello(ctx context.Context, req *proto.HelloRequest, rsp *proto
 }
 
 func main() {
-	service := micro.NewService(
+	fmt.Println(quote.Go())
+	
+}	service := micro.NewService(
 		micro.Name("greeter"),
 	)
 

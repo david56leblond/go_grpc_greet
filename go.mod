@@ -1,6 +1,6 @@
-module gitlab.com/gitlab-org/project-templates/go-micro
+module dc01dgitlab01v.atempo.com/davidb/go
 
-go 1.19
+go 1.25
 
 require (
 	go-micro.dev/v4 v4.9.0

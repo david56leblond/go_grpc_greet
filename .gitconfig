@@ -1,0 +1,2 @@
+[url "ssh://davidb@dc01dgitlab01v.atempo.com/"]
+    insteadOf = https://dc01dgitlab01v.atempo.com/
