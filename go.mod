@@ -1,6 +1,6 @@
 module dc01dgitlab01v.atempo.com/davidb/go
 
-go 1.25
+go 1.20
 
 require (
 	go-micro.dev/v4 v4.9.0
@@ -48,4 +48,6 @@ require (
 	golang.org/x/text v0.3.6 // indirect
 	gopkg.in/tomb.v1 v1.0.0-20141024135613-dd632973f1e7 // indirect
 	gopkg.in/warnings.v0 v0.1.2 // indirect
+	rsc.io/quote/v4 v4.0.1 // direct
+	rsc.io/sampler v1.3.0 // indirect
 )

@@ -1,0 +1,10 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Greet",
+			"type": "shell",
+			"command": "micro --server_address localhost:8080 call greeter Greeter.Hello '{\"name\": \"David\"}'"
+		},
+	]
+}  

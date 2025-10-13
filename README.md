@@ -1,6 +1,6 @@
 # Introduction
 
-This is a template for doing go-micro development using GitLab. It's based on the
+go-micro development using GitLab. It's based on the
 [helloworld](https://github.com/micro/services/blob/master/helloworld) Go Micro
 template.
 
@@ -9,18 +9,6 @@ template.
 - [GitLab CI Documentation](https://docs.gitlab.com/ee/ci/)
 - [Go Micro Introduction](https://micro.dev/introduction)
 - [Go Micro Documentation](https://micro.dev/docs)
-
-# Getting started
-
-First thing to do is update `main.go` with your new project path:
-
-```diff
--       proto "gitlab.com/gitlab-org/project-templates/go-micro/proto"
-+       proto "gitlab.com/$YOUR_NAMESPACE/$PROJECT_NAME/proto"
-```
-
-Note that these are not actual environment variables, but values you should
-replace.
 
 ## What's contained in this project
 
@@ -43,7 +31,7 @@ go run main.go --server_address localhost:8080
 ## Query Service
 
 ```
-micro call --address localhost:8080 greeter Greeter.Hello '{"name": "John"}'
+micro --server_address localhost:8080 call greeter Greeter.Hello '{"name": "David"}'
 ```
 
 ## Generate code from protobuf file
